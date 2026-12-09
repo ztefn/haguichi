@@ -298,7 +298,8 @@ overlay-split-view .rich-list row button.error image {
 }
 
 #network-list > scrolledwindow > listview > row .network-node-offline {
-  background: alpha(@SILVER_500, 0.6);
+  background: @fg_color;
+  opacity: 0.35;
 }
 
 

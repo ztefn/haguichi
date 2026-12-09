@@ -19,6 +19,6 @@
 }
 
 #network-list > scrolledwindow > listview > row .network-node-offline {
-  background: @dark_1;
+  opacity: 0.4;
 }
 

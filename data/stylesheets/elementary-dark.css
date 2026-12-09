@@ -48,6 +48,6 @@ overlay-split-view widget.sidebar-pane {
 }
 
 #network-list > scrolledwindow > listview > row .network-node-offline {
-  background: alpha(@SILVER_300, 0.6);
+  opacity: 0.475;
 }
 
