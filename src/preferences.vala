@@ -294,12 +294,12 @@ namespace Haguichi {
         private ListStore get_file_filters () {
             var tar = new Gtk.FileFilter ();
             tar.set_filter_name (_("All supported archives"));
-            tar.add_mime_type ("application/x-tar");
             tar.add_mime_type ("application/x-compressed-tar");
             tar.add_mime_type ("application/x-bzip-compressed-tar");
             tar.add_mime_type ("application/x-lzma-compressed-tar");
             tar.add_mime_type ("application/x-xz-compressed-tar");
             tar.add_mime_type ("application/x-zstd-compressed-tar");
+            tar.add_mime_type ("application/x-tar");
 
             var filters = new ListStore (typeof (Gtk.FileFilter));
             filters.append (tar);
