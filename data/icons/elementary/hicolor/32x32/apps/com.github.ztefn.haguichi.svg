@@ -1,50 +1,42 @@
-<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" version="1.1" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<svg version="1.1" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
  <defs>
-  <linearGradient id="f" y2="25.901" gradientUnits="userSpaceOnUse" x2="-77.819" gradientTransform="matrix(1,0,0,-1,254,302)" y1="129" x1="-150">
+  <linearGradient id="f" x1="-150" x2="-77.819" y1="129" y2="25.901" gradientTransform="matrix(.13246 0 0 -.14047 30.093 35.666)" gradientUnits="userSpaceOnUse">
    <stop stop-color="#640f0f" offset="0"/>
    <stop stop-color="#ff4f4f" offset=".12214"/>
    <stop stop-color="#f30000" offset="1"/>
   </linearGradient>
-  <linearGradient id="e" y2="212.96" gradientUnits="userSpaceOnUse" x2="-112.1" gradientTransform="matrix(1,0,0,-1,254,302)" y1="82.584" x1="-56.871">
+  <linearGradient id="e" x1="-56.871" x2="-112.1" y1="82.584" y2="212.96" gradientTransform="matrix(.13246 0 0 -.14047 30.093 35.666)" gradientUnits="userSpaceOnUse">
    <stop stop-color="#ff7a55" offset="0"/>
    <stop stop-color="#ffb484" offset="1"/>
   </linearGradient>
-  <linearGradient id="h" y2="255" gradientUnits="userSpaceOnUse" x2="176.21" y1="105.85" x1="91.44">
+  <linearGradient id="h" x1="91.44" x2="176.21" y1="105.85" y2="255" gradientTransform="matrix(.13246 0 0 .14047 -3.5517 -6.7561)" gradientUnits="userSpaceOnUse">
    <stop stop-color="#fff" offset="0"/>
    <stop stop-color="#fff" stop-opacity=".137" offset=".13812"/>
    <stop stop-color="#fff" stop-opacity=".098" offset=".87978"/>
    <stop stop-color="#fff" stop-opacity=".596" offset="1"/>
   </linearGradient>
-  <linearGradient id="g" y2="39.999" gradientUnits="userSpaceOnUse" x2="25.058" gradientTransform="matrix(.087963 0 0 .98 22.417 2.34)" y1="47.028" x1="25.058">
+  <linearGradient id="g" x1="25.058" x2="25.058" y1="47.028" y2="39.999" gradientTransform="matrix(.24999 0 0 .42857 14.502 10.857)" gradientUnits="userSpaceOnUse">
    <stop stop-color="#181818" stop-opacity="0" offset="0"/>
    <stop stop-color="#181818" offset=".5"/>
    <stop stop-color="#181818" stop-opacity="0" offset="1"/>
   </linearGradient>
-  <radialGradient id="c" xlink:href="#a" gradientUnits="userSpaceOnUse" cy="43.5" cx="4.993" gradientTransform="matrix(.56403 0 0 1.372 22.941 -104.65)" r="2.5"/>
+  <radialGradient id="c" cx="4.993" cy="43.5" r="2.5" gradientTransform="matrix(1.603 0 0 .6 15.991 -55.599)" gradientUnits="userSpaceOnUse" xlink:href="#a"/>
   <linearGradient id="a">
    <stop stop-color="#181818" offset="0"/>
    <stop stop-color="#181818" stop-opacity="0" offset="1"/>
   </linearGradient>
-  <radialGradient id="b" xlink:href="#a" gradientUnits="userSpaceOnUse" cy="43.5" cx="4.993" gradientTransform="matrix(.56403 0 0 1.372 -26.114 -104.65)" r="2.5"/>
-  <radialGradient id="d" gradientUnits="userSpaceOnUse" cy="93.468" cx="-4.0288" gradientTransform="matrix(.32543 0 0 .049522 17.811 25.121)" r="35.338">
+  <radialGradient id="b" cx="4.993" cy="43.5" r="2.5" gradientTransform="matrix(1.603 0 0 .6 -25.009 -55.599)" gradientUnits="userSpaceOnUse" xlink:href="#a"/>
+  <radialGradient id="d" cx="-4.0288" cy="93.468" r="35.338" gradientTransform="matrix(.32543 0 0 .049522 16.811 25.121)" gradientUnits="userSpaceOnUse">
    <stop offset="0"/>
    <stop stop-opacity="0" offset="1"/>
   </radialGradient>
  </defs>
- <path opacity=".1" style="color:#000000" d="m28 29.75a11.5 1.75 0 0 1 -23 0 11.5 1.75 0 1 1 23 0z" fill="url(#d)"/>
- <g style="enable-background:new" transform="matrix(2.7 0 0 .34014 -44.8 14.401)">
-  <g opacity=".35" transform="matrix(1.0526 0 0 1.2857 -1.2632 -13.429)">
-   <rect height="6.86" width="2.463" y="41.54" x="23.296" fill="url(#g)"/>
-   <rect opacity="1" style="enable-background:new" transform="scale(1,-1)" height="6.86" width="1.4074" y="-48.4" x="25.759" fill="url(#c)"/>
-   <rect opacity="1" style="enable-background:new" transform="scale(-1)" height="6.86" width="1.4074" y="-48.4" x="-23.296" fill="url(#b)"/>
-  </g>
- </g>
- <g style="enable-background:new" transform="matrix(.13246 0 0 .14047 -2.5518 -6.7561)">
-  <path style="color:#000000;enable-background:new" d="m150.4 258h64.334l-88.403-96.278h-64.334z" fill="url(#f)"/>
-  <g stroke-width="7.331">
-   <path style="color:#000000;enable-background:new" d="m150.4 66h64.334l-88.403 96-33.14 33.69-31.19-33.69z" stroke-opacity=".4" stroke="#f33500" stroke-linecap="round" fill="url(#e)"/>
-   <path opacity=".5" style="color:#000000;enable-background:new" d="m153.64 73.194-81.742 88.796c27.298 30.847 56.737 60.962 82.099 88.988h44.232l-81.652-88.965 81.349-88.718z" stroke="url(#h)" stroke-linecap="round" fill="none"/>
-   <path style="color:#000000;enable-background:new" d="m95.094 197.74 55.31 60.261h64.334l-88.403-96.278" stroke-opacity=".4" stroke="#950804" fill="none"/>
-  </g>
- </g>
+ <path d="m27 29.75a11.5 1.75 0 0 1-23 0 11.5 1.75 0 1 1 23 0z" fill="url(#d)" opacity=".1"/>
+ <rect x="17" y="28" width="6.9999" height="3" fill="url(#g)" opacity=".35"/>
+ <rect transform="scale(1,-1)" x="24" y="-31" width="3.9999" height="3" fill="url(#c)" opacity=".35"/>
+ <rect transform="scale(-1)" x="-17" y="-31" width="3.9999" height="3" fill="url(#b)" opacity=".35"/>
+ <path d="m16.37 29.485h8.5217l-11.71-13.524h-8.5217z" fill="url(#f)" stroke-width=".13641"/>
+ <path d="m16.37 2.5149h8.5217l-11.71 13.485-4.3897 4.7324-4.1314-4.7324z" fill="url(#e)" stroke="#f33500" stroke-linecap="round" stroke-opacity=".4"/>
+ <path d="m16.799 3.5255-10.828 12.473c3.6159 4.3331 7.5154 8.5633 10.875 12.5h5.859l-10.816-12.497 10.775-12.462z" fill="none" opacity=".5" stroke="url(#h)" stroke-linecap="round" stroke-width=".99999"/>
+ <path d="m9.0445 21.02 7.3264 8.4649h8.5217l-11.71-13.524" fill="none" stroke="#950804" stroke-opacity=".4" stroke-width=".99999"/>
 </svg>
