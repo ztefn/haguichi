@@ -105,6 +105,12 @@ namespace Haguichi {
             if (theme_name.has_prefix ("Yaru") || theme_name == "elementary") {
                 network_leave_button.icon_name = "system-log-out-symbolic";
             }
+
+            // Use different password icon for Breeze theme because it does not have the symbolic variant and
+            // more importantly the metaphor is a lock instead of key which clashes with the network access icon
+            if (theme_name.has_prefix ("breeze")) {
+                network_password_button.icon_name = "input-keyboard-symbolic";
+            }
         }
 
         [GtkCallback]
