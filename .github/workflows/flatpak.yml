@@ -1,0 +1,40 @@
+name: Flatpak
+
+on:
+  push:
+    branches: [master]
+
+jobs:
+  flatpak:
+    name: Flatpak (${{ matrix.arch }}, ${{ matrix.name }})
+    runs-on: ubuntu-latest
+    container:
+      image: ${{ matrix.container-image }}
+      options: --privileged
+
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: gnome
+            manifest-path: com.github.ztefn.haguichi.Devel.json
+            container-image: ghcr.io/flathub-infra/flatpak-github-actions:gnome-51
+            repository-name: flathub
+            repository-url: https://flathub.org/repo/flathub.flatpakrepo
+          - name: elementary
+            manifest-path: elementary/com.github.ztefn.haguichi.json
+            container-image: ghcr.io/elementary/flatpak-platform/runtime:8.2-x86_64
+            repository-name: appcenter
+            repository-url: https://flatpak.elementary.io/repo.flatpakrepo
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Build
+        uses: flatpak/flatpak-github-actions/flatpak-builder@v6
+        with:
+          bundle: haguichi-${{ matrix.name }}.flatpak
+          manifest-path: ${{ matrix.manifest-path }}
+          repository-name: ${{ matrix.repository-name }}
+          repository-url: ${{ matrix.repository-url }}
+          cache-key: flatpak-builder-${{ matrix.name }}-${{ github.sha }}
