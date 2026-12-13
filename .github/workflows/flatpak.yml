@@ -6,7 +6,7 @@ on:
 
 jobs:
   flatpak:
-    name: Flatpak (${{ matrix.arch }}, ${{ matrix.name }})
+    name: Flatpak (${{ matrix.name }})
     runs-on: ubuntu-latest
     container:
       image: ${{ matrix.container-image }}
