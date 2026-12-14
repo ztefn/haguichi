@@ -1,4 +1,4 @@
-name: Flatpak
+name: CI
 
 on:
   push:

@@ -2,3 +2,4 @@ _build
 build
 *~
 .*
+!.github
