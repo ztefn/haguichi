@@ -15,9 +15,7 @@ vala_version = meson.get_compiler('vala').version()
 if get_option('profile') == 'development'
   git = find_program('git', required: false, disabler: true)
   rev = run_command(git, 'rev-parse', '--short', 'HEAD', check: false).stdout().strip()
-  if rev != ''
-    app_version += '-' + rev
-  endif
+  app_version += '-' + (rev != '' ? rev : 'devel')
 endif
 
 add_project_arguments(
