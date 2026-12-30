@@ -13,8 +13,8 @@ schema_base  = '/' + app_id.replace('.', '/')
 vala_version = meson.get_compiler('vala').version()
 
 if get_option('profile') == 'development'
-  git = find_program('git', required: false, disabler: true)
-  rev = run_command(git, 'rev-parse', '--short', 'HEAD', check: false).stdout().strip()
+  git = find_program('git', required: false)
+  rev = git.found() ? run_command(git, 'rev-parse', '--short', 'HEAD', check: false).stdout().strip() : ''
   app_version += '-' + (rev != '' ? rev : 'devel')
 endif
 
